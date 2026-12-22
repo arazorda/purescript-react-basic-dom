@@ -12,7 +12,7 @@ import Foreign.Object (Object)
 import Prim.Row (class Union)
 import React.Basic (JSX, ReactComponent, Ref, element)
 import React.Basic.DOM.Form (FormAction)
-import React.Basic.DOM.Internal (CSS, unsafeCreateDOMComponent)
+import React.Basic.DOM.Internal (CSS, TrustedHtml, unsafeCreateDOMComponent)
 import React.Basic.Events (EventHandler)
 import Unsafe.Coerce (unsafeCoerce)
 import Web.DOM (Node)
@@ -39,7 +39,7 @@ type Props_a =
   , contextMenu :: String
   , coords :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -210,7 +210,7 @@ type Props_a =
   , shape :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -271,7 +271,7 @@ type Props_abbr =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -437,7 +437,7 @@ type Props_abbr =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -496,7 +496,7 @@ type Props_address =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -662,7 +662,7 @@ type Props_address =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -722,7 +722,7 @@ type Props_area =
   , contextMenu :: String
   , coords :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -892,7 +892,7 @@ type Props_area =
   , shape :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -950,7 +950,7 @@ type Props_article =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -1116,7 +1116,7 @@ type Props_article =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -1175,7 +1175,7 @@ type Props_aside =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -1341,7 +1341,7 @@ type Props_aside =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -1401,7 +1401,7 @@ type Props_audio =
   , contextMenu :: String
   , controls :: Boolean
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -1618,7 +1618,7 @@ type Props_audio =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -1677,7 +1677,7 @@ type Props_b =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -1843,7 +1843,7 @@ type Props_b =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -1901,7 +1901,7 @@ type Props_base =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -2068,7 +2068,7 @@ type Props_base =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -2125,7 +2125,7 @@ type Props_bdi =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -2291,7 +2291,7 @@ type Props_bdi =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -2350,7 +2350,7 @@ type Props_bdo =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -2516,7 +2516,7 @@ type Props_bdo =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -2576,7 +2576,7 @@ type Props_blockquote =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -2742,7 +2742,7 @@ type Props_blockquote =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -2801,7 +2801,7 @@ type Props_body =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -2967,7 +2967,7 @@ type Props_body =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -3025,7 +3025,7 @@ type Props_br =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -3191,7 +3191,7 @@ type Props_br =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -3247,7 +3247,7 @@ type Props_button =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -3418,7 +3418,7 @@ type Props_button =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -3479,7 +3479,7 @@ type Props_canvas =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -3646,7 +3646,7 @@ type Props_canvas =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -3706,7 +3706,7 @@ type Props_caption =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -3872,7 +3872,7 @@ type Props_caption =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -3931,7 +3931,7 @@ type Props_cite =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -4097,7 +4097,7 @@ type Props_cite =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -4156,7 +4156,7 @@ type Props_code =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -4322,7 +4322,7 @@ type Props_code =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -4380,7 +4380,7 @@ type Props_col =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -4547,7 +4547,7 @@ type Props_col =
   , slot :: String
   , span :: Int
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -4604,7 +4604,7 @@ type Props_colgroup =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -4771,7 +4771,7 @@ type Props_colgroup =
   , slot :: String
   , span :: Int
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -4831,7 +4831,7 @@ type Props_data =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -4997,7 +4997,7 @@ type Props_data =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -5057,7 +5057,7 @@ type Props_datalist =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -5223,7 +5223,7 @@ type Props_datalist =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -5282,7 +5282,7 @@ type Props_dd =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -5448,7 +5448,7 @@ type Props_dd =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -5508,7 +5508,7 @@ type Props_del =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -5674,7 +5674,7 @@ type Props_del =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -5733,7 +5733,7 @@ type Props_details =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -5901,7 +5901,7 @@ type Props_details =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -5960,7 +5960,7 @@ type Props_dfn =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -6126,7 +6126,7 @@ type Props_dfn =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -6186,7 +6186,7 @@ type Props_dialog =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -6357,7 +6357,7 @@ type Props_dialog =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -6416,7 +6416,7 @@ type Props_div =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -6582,7 +6582,7 @@ type Props_div =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -6641,7 +6641,7 @@ type Props_dl =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -6807,7 +6807,7 @@ type Props_dl =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -6866,7 +6866,7 @@ type Props_dt =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -7032,7 +7032,7 @@ type Props_dt =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -7091,7 +7091,7 @@ type Props_em =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -7257,7 +7257,7 @@ type Props_em =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -7315,7 +7315,7 @@ type Props_embed =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -7483,7 +7483,7 @@ type Props_embed =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -7541,7 +7541,7 @@ type Props_fieldset =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -7710,7 +7710,7 @@ type Props_fieldset =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -7769,7 +7769,7 @@ type Props_figcaption =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -7935,7 +7935,7 @@ type Props_figcaption =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -7994,7 +7994,7 @@ type Props_figure =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -8160,7 +8160,7 @@ type Props_figure =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -8219,7 +8219,7 @@ type Props_footer =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -8385,7 +8385,7 @@ type Props_footer =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -8447,7 +8447,7 @@ type Props_form =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -8619,7 +8619,7 @@ type Props_form =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -8679,7 +8679,7 @@ type Props_h1 =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -8845,7 +8845,7 @@ type Props_h1 =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -8904,7 +8904,7 @@ type Props_h2 =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -9070,7 +9070,7 @@ type Props_h2 =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -9129,7 +9129,7 @@ type Props_h3 =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -9295,7 +9295,7 @@ type Props_h3 =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -9354,7 +9354,7 @@ type Props_h4 =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -9520,7 +9520,7 @@ type Props_h4 =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -9579,7 +9579,7 @@ type Props_h5 =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -9745,7 +9745,7 @@ type Props_h5 =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -9804,7 +9804,7 @@ type Props_h6 =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -9970,7 +9970,7 @@ type Props_h6 =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -10029,7 +10029,7 @@ type Props_head =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -10196,7 +10196,7 @@ type Props_head =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -10255,7 +10255,7 @@ type Props_header =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -10421,7 +10421,7 @@ type Props_header =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -10480,7 +10480,7 @@ type Props_hgroup =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -10646,7 +10646,7 @@ type Props_hgroup =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -10704,7 +10704,7 @@ type Props_hr =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -10871,7 +10871,7 @@ type Props_hr =
   , size :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -10928,7 +10928,7 @@ type Props_html =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -11095,7 +11095,7 @@ type Props_html =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -11154,7 +11154,7 @@ type Props_i =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -11320,7 +11320,7 @@ type Props_i =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -11381,7 +11381,7 @@ type Props_iframe =
   , contextMenu :: String
   , credentialless :: Boolean
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -11556,7 +11556,7 @@ type Props_iframe =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -11616,7 +11616,7 @@ type Props_img =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , decoding :: String
@@ -11794,7 +11794,7 @@ type Props_img =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -11857,7 +11857,7 @@ type Props_input =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , defaultChecked :: Boolean
@@ -12043,7 +12043,7 @@ type Props_input =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , step :: String
@@ -12104,7 +12104,7 @@ type Props_ins =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -12270,7 +12270,7 @@ type Props_ins =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -12329,7 +12329,7 @@ type Props_kbd =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -12495,7 +12495,7 @@ type Props_kbd =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -12555,7 +12555,7 @@ type Props_keygen =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -12724,7 +12724,7 @@ type Props_keygen =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -12783,7 +12783,7 @@ type Props_label =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -12950,7 +12950,7 @@ type Props_label =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -13009,7 +13009,7 @@ type Props_legend =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -13175,7 +13175,7 @@ type Props_legend =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -13234,7 +13234,7 @@ type Props_li =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -13400,7 +13400,7 @@ type Props_li =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -13463,7 +13463,7 @@ type Props_link =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -13642,7 +13642,7 @@ type Props_link =
   , sizes :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -13700,7 +13700,7 @@ type Props_main =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -13866,7 +13866,7 @@ type Props_main =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -13925,7 +13925,7 @@ type Props_map =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -14092,7 +14092,7 @@ type Props_map =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -14151,7 +14151,7 @@ type Props_mark =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -14317,7 +14317,7 @@ type Props_mark =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -14376,7 +14376,7 @@ type Props_math =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -14542,7 +14542,7 @@ type Props_math =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -14601,7 +14601,7 @@ type Props_menu =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -14767,7 +14767,7 @@ type Props_menu =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -14825,7 +14825,7 @@ type Props_menuitem =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -14992,7 +14992,7 @@ type Props_menuitem =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -15048,7 +15048,7 @@ type Props_meta =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -15215,7 +15215,7 @@ type Props_meta =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -15271,7 +15271,7 @@ type Props_meter =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -15442,7 +15442,7 @@ type Props_meter =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -15502,7 +15502,7 @@ type Props_nav =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -15668,7 +15668,7 @@ type Props_nav =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -15727,7 +15727,7 @@ type Props_noscript =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -15893,7 +15893,7 @@ type Props_noscript =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -15952,7 +15952,7 @@ type Props_object =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , data :: String
   , datatype :: String
   , dateTime :: String
@@ -16122,7 +16122,7 @@ type Props_object =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -16183,7 +16183,7 @@ type Props_ol =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -16350,7 +16350,7 @@ type Props_ol =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , start :: Int
@@ -16411,7 +16411,7 @@ type Props_optgroup =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -16579,7 +16579,7 @@ type Props_optgroup =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -16638,7 +16638,7 @@ type Props_option =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -16807,7 +16807,7 @@ type Props_option =
   , selected :: Boolean
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -16867,7 +16867,7 @@ type Props_output =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -17035,7 +17035,7 @@ type Props_output =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -17094,7 +17094,7 @@ type Props_p =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -17260,7 +17260,7 @@ type Props_p =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -17318,7 +17318,7 @@ type Props_param =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -17485,7 +17485,7 @@ type Props_param =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -17543,7 +17543,7 @@ type Props_picture =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -17709,7 +17709,7 @@ type Props_picture =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -17768,7 +17768,7 @@ type Props_pre =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -17934,7 +17934,7 @@ type Props_pre =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -17994,7 +17994,7 @@ type Props_progress =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -18161,7 +18161,7 @@ type Props_progress =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -18222,7 +18222,7 @@ type Props_q =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -18388,7 +18388,7 @@ type Props_q =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -18447,7 +18447,7 @@ type Props_rb =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -18613,7 +18613,7 @@ type Props_rb =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -18672,7 +18672,7 @@ type Props_rp =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -18838,7 +18838,7 @@ type Props_rp =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -18897,7 +18897,7 @@ type Props_rt =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -19063,7 +19063,7 @@ type Props_rt =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -19122,7 +19122,7 @@ type Props_rtc =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -19288,7 +19288,7 @@ type Props_rtc =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -19347,7 +19347,7 @@ type Props_ruby =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -19513,7 +19513,7 @@ type Props_ruby =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -19572,7 +19572,7 @@ type Props_s =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -19738,7 +19738,7 @@ type Props_s =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -19797,7 +19797,7 @@ type Props_samp =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -19963,7 +19963,7 @@ type Props_samp =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -20024,7 +20024,7 @@ type Props_script =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , defer :: Boolean
@@ -20197,7 +20197,7 @@ type Props_script =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -20257,7 +20257,7 @@ type Props_search =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -20423,7 +20423,7 @@ type Props_search =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -20482,7 +20482,7 @@ type Props_section =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -20648,7 +20648,7 @@ type Props_section =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -20708,7 +20708,7 @@ type Props_select =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , defaultValue :: String
@@ -20883,7 +20883,7 @@ type Props_select =
   , size :: Int
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -20943,7 +20943,7 @@ type Props_slot =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -21110,7 +21110,7 @@ type Props_slot =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -21169,7 +21169,7 @@ type Props_small =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -21335,7 +21335,7 @@ type Props_small =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -21393,7 +21393,7 @@ type Props_source =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -21562,7 +21562,7 @@ type Props_source =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -21619,7 +21619,7 @@ type Props_span =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -21785,7 +21785,7 @@ type Props_span =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -21844,7 +21844,7 @@ type Props_strong =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -22010,7 +22010,7 @@ type Props_strong =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -22070,7 +22070,7 @@ type Props_style =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -22240,7 +22240,7 @@ type Props_style =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -22300,7 +22300,7 @@ type Props_sub =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -22466,7 +22466,7 @@ type Props_sub =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -22525,7 +22525,7 @@ type Props_summary =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -22691,7 +22691,7 @@ type Props_summary =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -22750,7 +22750,7 @@ type Props_sup =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -22916,7 +22916,7 @@ type Props_sup =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -22975,7 +22975,7 @@ type Props_table =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -23141,7 +23141,7 @@ type Props_table =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -23202,7 +23202,7 @@ type Props_tbody =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -23368,7 +23368,7 @@ type Props_tbody =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -23427,7 +23427,7 @@ type Props_td =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -23596,7 +23596,7 @@ type Props_td =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -23656,7 +23656,7 @@ type Props_template =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -23822,7 +23822,7 @@ type Props_template =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -23885,7 +23885,7 @@ type Props_textarea =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , defaultValue :: String
@@ -24060,7 +24060,7 @@ type Props_textarea =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -24121,7 +24121,7 @@ type Props_tfoot =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -24287,7 +24287,7 @@ type Props_tfoot =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -24346,7 +24346,7 @@ type Props_th =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -24515,7 +24515,7 @@ type Props_th =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -24575,7 +24575,7 @@ type Props_thead =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -24741,7 +24741,7 @@ type Props_thead =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -24800,7 +24800,7 @@ type Props_time =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -24966,7 +24966,7 @@ type Props_time =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -25025,7 +25025,7 @@ type Props_title =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -25191,7 +25191,7 @@ type Props_title =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -25250,7 +25250,7 @@ type Props_tr =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -25416,7 +25416,7 @@ type Props_tr =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -25474,7 +25474,7 @@ type Props_track =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , default :: Boolean
@@ -25644,7 +25644,7 @@ type Props_track =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -25700,7 +25700,7 @@ type Props_u =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -25866,7 +25866,7 @@ type Props_u =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -25925,7 +25925,7 @@ type Props_ul =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -26091,7 +26091,7 @@ type Props_ul =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -26151,7 +26151,7 @@ type Props_var =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -26317,7 +26317,7 @@ type Props_var =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -26377,7 +26377,7 @@ type Props_video =
   , contextMenu :: String
   , controls :: Boolean
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -26598,7 +26598,7 @@ type Props_video =
   , slot :: String
   , spellCheck :: Boolean
   , src :: String
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS
@@ -26657,7 +26657,7 @@ type Props_wbr =
   , contentEditable :: Boolean
   , contextMenu :: String
   , crossOrigin :: String
-  , dangerouslySetInnerHTML :: { __html :: String }
+  , dangerouslySetInnerHTML :: { __html :: TrustedHtml }
   , datatype :: String
   , dateTime :: String
   , dir :: String
@@ -26823,7 +26823,7 @@ type Props_wbr =
   , security :: String
   , slot :: String
   , spellCheck :: Boolean
-  , srcDoc :: JSX
+  , srcDoc :: TrustedHtml
   , srcLang :: String
   , srcSet :: String
   , style :: CSS

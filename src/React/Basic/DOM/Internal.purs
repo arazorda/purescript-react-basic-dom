@@ -37,6 +37,14 @@ css = unsafeCoerce
 -- | ```
 foreign import mergeStyles :: Array CSS -> CSS
 
+-- | HTML that React inserts as it is, for `dangerouslySetInnerHTML` and `srcDoc`.
+foreign import data TrustedHtml :: Type
+
+-- | Mark HTML as safe to insert: you wrote it, or a sanitizer returned it.
+-- | A `<script>` in it can run.
+unsafeTrustedHtml :: String -> TrustedHtml
+unsafeTrustedHtml = unsafeCoerce
+
 -- | Create a callback ref from an `Effect` callback.
 -- | Compatible with React 19 `ref` props on DOM elements.
 callbackRef :: (Nullable Node -> Effect Unit) -> Ref (Nullable Node)

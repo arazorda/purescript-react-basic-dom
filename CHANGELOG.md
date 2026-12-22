@@ -8,6 +8,7 @@
 - Removed legacy React 18/pre-18 APIs deleted in React 19 from `React.Basic.DOM`:
   - `render`, `render'`, `hydrate`, `hydrate'`, and `unmount` (use `React.Basic.DOM.Client` instead).
 - Changed `action` (on `<form>`) and `formAction` (on `<button>` / `<input>`) from `String` to `FormAction` (use `formActionUrl` for URL strings, `formAction` for `Effect` actions, or `formActionAff` for async `Aff` actions).
+- Changed `__html` in `dangerouslySetInnerHTML` from `String`, and `srcDoc` from `JSX`, to `TrustedHtml`. Wrap HTML that you wrote or sanitized in `unsafeTrustedHtml`.
 - Changed `unselectable` prop type from `Boolean` to `String` (`"on" | "off"`) to match React's DOM expectations.
 - Moved `menuitem` into void elements (removed `menuitem_` and `children` from `Props_menuitem`, matching React 19).
 - Migrated build tooling from Bower / Pulp / Spago 0.20 (`.dhall`) to Spago 1.x (`spago.yaml` + PureScript Registry) and `pnpm`.
